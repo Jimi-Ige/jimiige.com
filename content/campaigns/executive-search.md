@@ -80,7 +80,7 @@ mandates.
 
 It cannot. A consultant who can win a search, run it well, and stand behind
 the shortlist arrives with a network that took a career to build, and the
-market rarely sells one at a price the model affords. Desks and databases
+market does not sell one at a price the model affords. Desks and databases
 were never the constraint. Consultant attention is.
 
 So the real growth question is not "how do we hire rainmakers faster." It is
@@ -90,26 +90,24 @@ spent. Candidate conversations and references qualify. Market maps rebuilt
 from scratch, status updates assembled by hand, and outreach admin do not.
 That is the capacity hiding in the firm you already have.
 
-I wrote a field playbook on exactly this. Link below.
-
 *Soft CTA:* Run More Searches with Governed AI →
 https://jimiige.com/governed-ai-for-executive-search.html?utm_source=linkedin&utm_medium=campaign_post&utm_campaign=governed-ai-ops_executive-search&utm_content=post-01
 
 ### Post 02 - Theme 1: Run more searches without proportional hiring
 
-Where does the causal evidence actually support AI in search work? Not in
-judging people. In the writing and assembly underneath the work.
+The causal evidence for AI in search work does not point at judging people.
+It points at the writing and assembly underneath the work.
 
 In a preregistered experiment published in Science in 2023, access to a
 general AI assistant cut time on occupation-specific professional writing
 tasks by about 40 percent and raised judged quality by about 18 percent,
-across roughly 453 college-educated professionals (Noy and Zhang). Those are
+across 453 college-educated professionals (Noy and Zhang). Those are
 controlled task-level results, evaluator-scored, not client mandates and not
 executive search, so do not read them as a firm-level number.
 
 But look at a search consultant's week through that lens. Pitch documents,
 candidate profiles, client updates, interview summaries, outreach drafts:
-the drafting layer is enormous, and none of it is the read on a person. Move
+that is the drafting layer, and none of it is the read on a person. Move
 that layer onto governed rails, keep the consultant on every send and every
 verdict, and the hours that come back are the hours clients are actually
 paying for.
@@ -142,10 +140,10 @@ Ask a search firm where last year's market map of a sector it works
 constantly is. Not the placed candidate. The map: who sits where, who moved,
 who was approachable and who was off-limits and why.
 
-In most firms the honest answer is "in the head of the researcher who built
-it," and that researcher may have left. So the next mandate in the same
-territory starts the map again, at research rates, under a client deadline,
-slightly worse.
+When the map was never written down, the honest answer is "in the head of
+the researcher who built it," and that researcher may have left. So the next
+mandate in the same territory starts the map again, at research rates, under
+a client deadline, slightly worse.
 
 A search firm's edge is what it already knows about its markets. A firm that
 cannot retrieve its own maps is renting its memory from whoever happens to
@@ -163,8 +161,9 @@ proving a track record the firm already proved.
 
 Somewhere in the files are the mandates that make this pitch credible: the
 comparable searches, the time-to-shortlist, the outcomes. Assembling that
-proof usually means a partner spelunking through old decks the night before,
-and discretion makes it harder, because half the record cannot be named.
+proof from an uncurated file means a partner spelunking through old decks
+the night before, and discretion makes it harder, because the record
+includes mandates the firm cannot name.
 
 The fix is a curated record of prior mandates with an owner, provenance, and
 the confidentiality already thought through: what can be said, what can be
@@ -196,17 +195,16 @@ https://jimiige.com/governed-ai-for-executive-search.html?utm_source=linkedin&ut
 
 ### Post 07 - Theme 3: Improve delivery without narrowing the lens
 
-The fear in every search partnership about AI is specific: that speed will
+The search-partnership fear about AI is specific: that speed will
 be bought with the lens, and the longlist will stop being worth a retained
 fee.
 
-Field evidence says the fear deserves respect. The same experiment that
-reported gains when consultants used AI on tasks inside its capability
-frontier also reported quality falling when they relied on it for tasks
-outside that frontier (Dell'Acqua et al., 2023; one elite consulting firm,
-task-level results, not a search firm). And where the frontier sits shifts
-with the model and the domain, so nobody gets to declare a task safe once
-and walk away.
+Field evidence says the fear deserves respect. In an experiment at one elite
+consulting firm, AI was reported to raise judged quality on tasks inside its
+capability frontier, and to lower it when consultants leaned on the tool
+outside that frontier (Dell'Acqua et al., 2023; task-level results, not a
+search firm). And where the frontier sits shifts with the model and the
+domain, so nobody gets to declare a task safe once and walk away.
 
 In search, the clearest outside-frontier move is letting a model decide who
 leaves the list. Pattern-matching favors the already visible, and an
@@ -222,10 +220,10 @@ https://jimiige.com/governed-ai-for-executive-search.html?utm_source=linkedin&ut
 A retained client has bought weeks of work they cannot see. The weekly
 update is where they decide whether to believe it.
 
-Most updates are assembled late on Friday from memory and optimism, and it
-shows: progress claims nobody could trace, declines quietly omitted, a
-stalling search rendered in confident prose. A client can read reassuring
-updates for a month before discovering the shortlist date moved.
+An update assembled late on Friday from memory and optimism shows what it
+is: progress claims nobody could trace, declines quietly omitted, a stalling
+search rendered in confident prose. A client can read reassuring updates for
+a month before discovering the shortlist date moved.
 
 Rebuild the update from the live record of the search instead: outreach,
 responses, conversations, declines, synthesized into a draft the consultant
@@ -264,7 +262,7 @@ that way are one incident from learning the difference in public.
 
 A search file holds the most sensitive fact of a person's working life: that
 they would consider a move, and everything they said while considering it.
-Much of it concerns people who never asked to be in anyone's database. A
+It also carries people who never asked to be in anyone's database at all. A
 tenant setting does not know which mandate a note belongs to, or that a
 referee's candor depends on never being quoted.
 
@@ -294,7 +292,7 @@ theirs. The exposure runs in both directions.
 The operating conclusion is the one good firms already believe for other
 reasons: machines may organize and assemble, and a human makes every reject
 decision, with the reasons recorded. That control is not compliance theater.
-It is also what keeps the longlist worth a retained fee.
+It is what keeps the longlist worth a retained fee.
 
 *Soft CTA:* The risk chapter covers both directions →
 https://jimiige.com/governed-ai-for-executive-search.html?utm_source=linkedin&utm_medium=campaign_post&utm_campaign=governed-ai-ops_executive-search&utm_content=post-11

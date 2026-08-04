@@ -90,8 +90,6 @@ have spent. The rest is re-solving solved tickets, rebuilding QBR packs by
 hand, and onboarding clients from memory. That is the capacity hiding in the
 desk you already have.
 
-I wrote a field playbook on exactly this. Link in the comments.
-
 *Soft CTA:* Scale Service Delivery with Governed AI →
 https://jimiige.com/governed-ai-for-managed-service-providers.html?utm_source=linkedin&utm_medium=campaign_post&utm_campaign=governed-ai-ops_managed-service-providers&utm_content=post-01
 
@@ -111,10 +109,10 @@ What does survive the move is the shape of the problem, not the size of the
 prize. Ticket work rewards accumulated knowledge: the engineer who has seen
 this failure before resolves it in a fraction of the time, and everyone else
 rediscovers it from scratch. That is exactly what a runbook corpus is
-supposed to fix, and mostly does not. So the honest move is not to bank
-somebody else's result. It is to baseline your own desk, put the corpus in
-front of the people actually answering tickets, and read what happens to
-resolution.
+supposed to fix, and a corpus nobody writes back to as tickets close cannot.
+So the honest move is not to bank somebody else's result. It is to baseline
+your own desk, put the corpus in front of the people actually answering
+tickets, and read what happens to resolution.
 
 *Soft CTA:* The playbook treats this exactly that carefully →
 https://jimiige.com/governed-ai-for-managed-service-providers.html?utm_source=linkedin&utm_medium=campaign_post&utm_campaign=governed-ai-ops_managed-service-providers&utm_content=post-02
@@ -126,9 +124,8 @@ seat.
 
 Not because it would not be useful. Because I have never found a primary
 source for it that survives scrutiny: open methods, a stated sample, no
-vendor thumb on the scale. The seat-economics benchmarks that circulate in
-this industry tend to arrive without published methods behind them, and a
-benchmark without methods is a rumor with confidence.
+vendor thumb on the scale. A seat-economics benchmark that arrives without
+published methods behind it is a rumor with confidence.
 
 What works instead is cheaper and more honest: price each agreement against
 the effort it actually consumes. Seats per engineer, recurring-ticket rate
@@ -151,7 +148,7 @@ tickets will now take longer to resolve, and nobody will attribute a single
 one of them to the resignation.
 
 Tribal knowledge is a single point of failure with a notice period. The fix
-is not a documentation sprint, those die on the first busy Monday. It is
+is not a documentation sprint. Those die on the first busy Monday. It is
 making the write-back part of closing the ticket: the resolution becomes a
 runbook entry as the ticket closes, with an owner and a review date, so the
 knowledge stops being personal property. That is an operating change, and AI
@@ -183,8 +180,8 @@ https://jimiige.com/governed-ai-for-managed-service-providers.html?utm_source=li
 
 ### Post 06, Theme 2: Stop re-solving tickets the desk already solved
 
-Watch what actually happens when a ticket escalates at most MSPs: the context
-does not travel with it.
+Watch what actually happens when a ticket escalates: the context does not
+travel with it.
 
 Tier three opens the ticket and finds a one-line description and a frustrated
 client. What tier one tried, what the environment showed, which runbook was
@@ -194,9 +191,9 @@ scratch, on a problem someone already spent two hours mapping.
 
 The fix is structural: escalation carries evidence or it does not happen.
 What was tried, what the system returned, which steps are ruled out. AI is
-genuinely good at assembling that record from ticket history, and the payoff
-lands at both ends: tier three starts from findings instead of from zero, and
-tier one learns from watching what tier three does with them.
+good at assembling that record from ticket history, and the payoff lands at
+both ends: tier three starts from findings instead of from zero, and tier
+one learns from watching what tier three does with them.
 
 *Soft CTA:* Escalation with evidence, in the playbook →
 https://jimiige.com/governed-ai-for-managed-service-providers.html?utm_source=linkedin&utm_medium=campaign_post&utm_campaign=governed-ai-ops_managed-service-providers&utm_content=post-06
@@ -295,9 +292,10 @@ https://jimiige.com/governed-ai-for-managed-service-providers.html?utm_source=li
 
 The AI adoption surveys now agree on one shape, and it should worry anyone
 running a service business: use is nearly universal, scaled value is not,
-and most experiments never make it out of the pilot phase (McKinsey State of
-AI 2025; Deloitte generative-AI survey 2025; self-reported consultancy
-surveys, skewed to large enterprises, and not audited financials).
+and the distance between the two is measured in pilots that never reached
+production (McKinsey State of AI 2025; Deloitte generative-AI survey 2025;
+self-reported consultancy surveys, skewed to large enterprises, and not
+audited financials).
 
 Access is not value capture. An assistant on every technician's screen is
 the beginning of the story, not the result.
@@ -326,9 +324,9 @@ approval unchanged, and instrument the desk numbers. Days 61 to 90: read the
 results against the baseline, codify what worked into runbooks and defaults,
 retire what did not, and brief leadership on evidence.
 
-Ninety days later you know something true about your own desk, which is more
-than most AI strategies ever deliver. And if the test says stop, you learned
-that for the price of a pilot instead of a platform.
+Ninety days later you know something true about your own desk, which is what
+a vendor's AI roadmap cannot give you. And if the test says stop, you
+learned that for the price of a pilot instead of a platform.
 
 *Soft CTA:* The Workflow Leverage & Trust Assessment is how the test starts →
 https://jimiige.com/workflow-leverage-assessment.html?utm_source=linkedin&utm_medium=campaign_post&utm_campaign=governed-ai-ops_managed-service-providers&utm_content=post-12

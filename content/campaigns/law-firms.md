@@ -1,4 +1,4 @@
-# Campaign - Law Firms
+# Campaign: Law Firms
 
 **Status: LIBRARY READY**
 
@@ -72,7 +72,7 @@ nothing in any post is legal advice.
 
 ## Posts
 
-### Post 01 - Theme 1: Grow matter capacity without proportional hiring
+### Post 01, Theme 1: Grow matter capacity without proportional hiring
 
 Every law firm growth plan I have seen lately leans on the same quiet
 assumption: that the pyramid scales.
@@ -93,13 +93,13 @@ the firm you already have.
 *Soft CTA:* Expand Matter Capacity with Governed AI →
 https://jimiige.com/governed-ai-for-law-firms.html?utm_source=linkedin&utm_medium=campaign_post&utm_campaign=governed-ai-ops_law-firms&utm_content=post-01
 
-### Post 02 - Theme 1: Grow matter capacity without proportional hiring
+### Post 02, Theme 1: Grow matter capacity without proportional hiring
 
 The billable hour makes "AI will save time" the least persuasive sentence
 you can say in a law firm. The skeptical partners are not wrong.
 
-In an hourly practice, an hour saved is not margin. Unexamined, it is simply
-an hour that was not billed. The same hour inside a fixed or capped fee
+In an hourly practice, an hour saved is not margin. Unexamined, it is an
+hour that was not billed. The same hour inside a fixed or capped fee
 arrangement is margin directly. Which means the honest capacity conversation
 starts with the fee map, not the tool list: where is the book hourly, where
 do the alternative fee arrangements live, and where does the firm already
@@ -112,7 +112,7 @@ program instead of against it.
 *Soft CTA:* Chapter 1 of the playbook is this argument in full →
 https://jimiige.com/governed-ai-for-law-firms.html?utm_source=linkedin&utm_medium=campaign_post&utm_campaign=governed-ai-ops_law-firms&utm_content=post-02
 
-### Post 03 - Theme 1: Grow matter capacity without proportional hiring
+### Post 03, Theme 1: Grow matter capacity without proportional hiring
 
 I will not tell you what share of your associates' hours is recoverable,
 because I have not measured your firm.
@@ -130,16 +130,16 @@ numbers make the argument, whichever way they point.
 *Soft CTA:* The Workflow Leverage & Trust Assessment is the fixed-scope way in →
 https://jimiige.com/workflow-leverage-assessment.html?utm_source=linkedin&utm_medium=campaign_post&utm_campaign=governed-ai-ops_law-firms&utm_content=post-03
 
-### Post 04 - Theme 2: Stop redrafting what the firm has already written
+### Post 04, Theme 2: Stop redrafting what the firm has already written
 
 Ask a partner where the firm's best version of a recurring agreement is. Not
 the signed PDF. The thinking: the fallback positions, the negotiated
 compromises, the clauses that survived a hard counterparty.
 
-In most firms the honest answer is "in the head of whoever drafted it," plus
-a matter file named after a client, findable only by people who already know
-it exists. So the next associate rebuilds it, at rates the client may
-refuse, slightly worse.
+In the firms I have worked in, the honest answer is "in the head of whoever
+drafted it," plus a matter file named after a client, findable only by people
+who already know it exists. So the next associate rebuilds it, at rates the
+client may refuse, slightly worse.
 
 A firm that cannot retrieve its own work product is renting its memory from
 whoever happens to remember. Retrieval with provenance, walled by client and
@@ -149,7 +149,7 @@ feature. It is an operating capability AI finally makes practical.
 *Soft CTA:* Precedent-to-Draft, chapter 4 of the playbook →
 https://jimiige.com/governed-ai-for-law-firms.html?utm_source=linkedin&utm_medium=campaign_post&utm_campaign=governed-ai-ops_law-firms&utm_content=post-04
 
-### Post 05 - Theme 2: Stop redrafting what the firm has already written
+### Post 05, Theme 2: Stop redrafting what the firm has already written
 
 Associate archaeology is a billing category no firm prints: the hours spent
 hunting for the right prior draft before the drafting can start.
@@ -167,7 +167,7 @@ Memory as infrastructure, not virtue.
 *Soft CTA:* How the precedent bank works in practice →
 https://jimiige.com/governed-ai-for-law-firms.html?utm_source=linkedin&utm_medium=campaign_post&utm_campaign=governed-ai-ops_law-firms&utm_content=post-05
 
-### Post 06 - Theme 2: Stop redrafting what the firm has already written
+### Post 06, Theme 2: Stop redrafting what the firm has already written
 
 Reuse has a failure mode no law firm needs described twice: one client's
 material surfacing in another client's draft.
@@ -187,9 +187,9 @@ same build.
 *Soft CTA:* The governance patterns, chapter 10 →
 https://jimiige.com/governed-ai-for-law-firms.html?utm_source=linkedin&utm_medium=campaign_post&utm_campaign=governed-ai-ops_law-firms&utm_content=post-06
 
-### Post 07 - Theme 3: Improve delivery without touching supervision
+### Post 07, Theme 3: Improve delivery without touching supervision
 
-The fear in every partner meeting about AI is the same fear, differently
+The partner-meeting fear about AI is the same fear, differently
 dressed: that speed will be bought with the firm's name.
 
 Field evidence says the fear deserves respect. In an experiment at one
@@ -217,7 +217,7 @@ the same gate is pure gain. A draft that skips the gate is not capacity.
 *Soft CTA:* Attorney review and privilege boundaries, chapter 7 →
 https://jimiige.com/governed-ai-for-law-firms.html?utm_source=linkedin&utm_medium=campaign_post&utm_campaign=governed-ai-ops_law-firms&utm_content=post-07
 
-### Post 08 - Theme 3: Improve delivery without touching supervision
+### Post 08, Theme 3: Improve delivery without touching supervision
 
 Write-downs are not discovered at the bill. They are only confirmed there.
 
@@ -238,7 +238,7 @@ trusting.
 *Soft CTA:* Matter-to-Management Insight, chapter 6 →
 https://jimiige.com/governed-ai-for-law-firms.html?utm_source=linkedin&utm_medium=campaign_post&utm_campaign=governed-ai-ops_law-firms&utm_content=post-08
 
-### Post 09 - Theme 3: Improve delivery without touching supervision
+### Post 09, Theme 3: Improve delivery without touching supervision
 
 The old client-update failure was the update that never went out. The new
 one is worse: the update that went out with nobody home.
@@ -257,7 +257,7 @@ routine. Drafted by a machine is fine. Sent unread is not.
 *Soft CTA:* More in the playbook →
 https://jimiige.com/governed-ai-for-law-firms.html?utm_source=linkedin&utm_medium=campaign_post&utm_campaign=governed-ai-ops_law-firms&utm_content=post-09
 
-### Post 10 - Theme 4: Govern AI without slowing the firm down
+### Post 10, Theme 4: Govern AI without slowing the firm down
 
 "Governance will slow the lawyers down" assumes governance is a committee.
 It should be rails.
@@ -288,14 +288,14 @@ whose people never have to stop and wonder whether they are allowed to.
 *Soft CTA:* Governance that speeds the firm up, chapter 10 →
 https://jimiige.com/governed-ai-for-law-firms.html?utm_source=linkedin&utm_medium=campaign_post&utm_campaign=governed-ai-ops_law-firms&utm_content=post-10
 
-### Post 11 - Theme 4: Govern AI without slowing the firm down
+### Post 11, Theme 4: Govern AI without slowing the firm down
 
-Clio's Legal Trends research reports that most legal professionals now use
-AI in their firms, while a large share say their firm has no AI policy or
-they are unaware of one (vendor data from a company that sells practice
-technology, with broad definitions of AI; an adoption survey, not causal
-proof of anything). Read together, those findings say the use arrived before
-the governance did.
+In law firms, AI use arrived before AI governance did. Clio's Legal Trends
+research reports that most legal professionals now use AI in their firms,
+while a large share say their firm has no AI policy or they are unaware of
+one (vendor data from a company that sells practice technology, with broad
+definitions of AI; an adoption survey, not causal proof of anything). The
+sequencing is my reading of those two findings, not a finding itself.
 
 Meanwhile your client's outside counsel guidelines may already have an AI
 section. The question is whether the firm has an answer per client, or an
@@ -319,7 +319,7 @@ between the program's funeral and its strongest moment.
 *Soft CTA:* Where the risk lives, chapter 8 →
 https://jimiige.com/governed-ai-for-law-firms.html?utm_source=linkedin&utm_medium=campaign_post&utm_campaign=governed-ai-ops_law-firms&utm_content=post-11
 
-### Post 12 - Theme 4: Govern AI without slowing the firm down
+### Post 12, Theme 4: Govern AI without slowing the firm down
 
 You do not need an AI transformation. You need one honest test.
 
@@ -332,8 +332,8 @@ verification unchanged, and instrument the numbers. Days 61 to 90: read the
 results against the baseline, codify what worked into defaults, retire what
 did not, and brief the partnership on evidence.
 
-Ninety days later the firm knows something true about itself, which is more
-than most AI strategies ever deliver. And if the test says stop, you learned
+Ninety days later the firm knows something true about itself, which is what
+an AI strategy deck cannot give you. And if the test says stop, you learned
 that for the price of a pilot instead of a program.
 
 *Soft CTA:* The Workflow Leverage & Trust Assessment is how the test starts →

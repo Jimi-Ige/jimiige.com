@@ -37,7 +37,7 @@ this campaign is tax, accounting, or audit advice.
 
 **Trigger events.**
 - Another season ended on overtime and on write-downs that surfaced at billing.
-- The growth plan needs experienced staff the hiring market has not supplied for several seasons.
+- The growth plan needs experienced staff the hiring market has not been supplying.
 - Reviewers and signing partners are the ceiling while preparation capacity is not.
 - The document chase consumed the first six weeks of the engagement calendar again.
 - A client asked, in a meeting or in the engagement letter, how the firm uses AI on their work.
@@ -90,11 +90,11 @@ Every CPA firm growth plan I have read lately rests on the same quiet
 assumption: that the firm can hire experienced people fast enough to keep up
 with the work it accepts.
 
-The profession has been saying otherwise for years. In the AICPA's 2024
-top-issues survey of 667 firms, finding qualified staff ranked as the top issue
-for every firm category except sole practitioners, with retaining them second
-at the largest sizes (self-reported issue rankings from U.S. firms, not a
-measured shortfall, and not an AI finding).
+The profession has been saying otherwise. In the AICPA's 2024 top-issues survey
+of 667 firms, finding qualified staff ranked as the top issue for every firm
+category except sole practitioners, with retaining them second at the largest
+sizes (self-reported issue rankings from U.S. firms, not a measured shortfall,
+and not an AI finding).
 
 Even that understates it, because staffing is not the binding constraint.
 Preparers can be hired. What cannot be hired quickly is the reviewer who
@@ -117,15 +117,15 @@ https://jimiige.com/governed-ai-for-accounting-cpa-firms.html?utm_source=linkedi
 quietly prices a bet: that the people hired to prepare will not simply move the
 queue further downstream.
 
-They usually do. Add preparers without adding review capacity and the files
-arrive faster at the same desks, the review queue lengthens, and the partners
-who sign spend the peak deeper in detail than they intended. The ceiling did
-not move. It just got a longer line in front of it.
+They do. Add preparers without adding review capacity and the files arrive
+faster at the same desks, the review queue lengthens, and the partners who sign
+spend the peak deeper in detail than they intended. The ceiling did not move. It
+just got a longer line in front of it.
 
-Which is why I ask firms for a number almost nobody tracks: how long a
+Which is why I ask firms for two numbers utilization cannot produce: how long a
 completed file waits before a reviewer opens it, and how many review cycles it
-takes before sign-off. Those two numbers describe the actual ceiling. Headcount
-describes the pressure on it.
+takes before sign-off. They describe the actual ceiling. Headcount describes the
+pressure on it.
 
 If the queue is the ceiling, the fix is not more arrivals. It is what arrives:
 a file assembled from the prior year and the firm's own approved sources, with
@@ -167,10 +167,10 @@ return or the issued report. The thinking: what the client's facts were, why
 the treatment went the way it did, what the reviewer questioned and how it was
 resolved.
 
-In a lot of firms the honest answer is "in the head of whoever prepared it,"
-and that person may be at a different firm now. So the rollforward becomes
-archaeology, performed at exactly the point in the calendar with no slack in
-it, by someone who was not there the first time.
+When the honest answer is "in the head of whoever prepared it," the firm is one
+resignation away from losing it. So the rollforward becomes archaeology,
+performed at exactly the point in the calendar with no slack in it, by someone
+who was not there the first time.
 
 A firm's prior-year file is the most valuable and least used asset it owns. The
 work has already been paid for once. Whether it earns anything the second time
@@ -197,11 +197,12 @@ against what was asked for. Seniors chase what did not arrive. Engagements
 start weeks late with the file still incomplete, and the whole thing consumes
 precisely the weeks when capacity is scarcest.
 
-Rebuilt as a governed workflow, it runs mostly in the background: the complete
-request list assembled at acceptance from the engagement type and the
-prior-year file, intake logged and matched against what was requested, status
-visible to both sides in one place instead of contested across two inboxes, and
-reminders drafted for a person to read, edit, and own before they send.
+Rebuilt as a governed workflow, it runs in the background until a person is
+needed: the complete request list assembled at acceptance from the engagement
+type and the prior-year file, intake logged and matched against what was
+requested, status visible to both sides in one place instead of contested across
+two inboxes, and reminders drafted for a person to read, edit, and own before
+they send.
 
 Then measure one thing, by client, season over season: days from engagement
 acceptance to a complete file in your hands. It is the rare capacity number
@@ -229,14 +230,14 @@ goes into a file that someone will sign.
 
 And one more decision, made before the rollout rather than after it: attest
 engagements get the strictest posture in the firm by default. Independence
-questions are much cheaper to answer in the design than in the review.
+questions are cheaper to answer in the design than in the review.
 
 *Soft CTA:* Where the risk lives, chapter 8 →
 https://jimiige.com/governed-ai-for-accounting-cpa-firms.html?utm_source=linkedin&utm_medium=campaign_post&utm_campaign=governed-ai-ops_accounting-cpa&utm_content=post-06
 
 ### Post 07, Theme 3: Improve delivery without thinning the review hierarchy
 
-The fear in every partner meeting about AI is the same fear, differently
+The partner-meeting fear about AI is the same fear, differently
 dressed: that speed will be bought with the signature.
 
 Field evidence says that fear deserves respect. In a field experiment at one
@@ -308,11 +309,11 @@ routine ones, because clients cannot tell which ones you considered routine.
 Drafted by a machine is fine. Sent unread is not.
 
 There is a second reason, beyond manners. The schedule that never arrives is
-often a signal about the client rather than about the mail: a controller who
-left, a system migration nobody mentioned, a business that is having a harder
-year than the interim numbers suggest. A tracker sees a missing item. A senior
-who reads the silence sees an engagement risk, and sometimes a conversation the
-partner should be having.
+information about the client, not just a gap in the request list: a controller
+who left, a system migration nobody mentioned, a business that is having a
+harder year than the interim numbers suggest. A tracker sees a missing item. A
+senior who reads the silence sees an engagement risk, and sometimes a
+conversation the partner should be having.
 
 *Soft CTA:* Client Onboarding & PBC, chapter 5 →
 https://jimiige.com/governed-ai-for-accounting-cpa-firms.html?utm_source=linkedin&utm_medium=campaign_post&utm_campaign=governed-ai-ops_accounting-cpa&utm_content=post-09
@@ -390,8 +391,8 @@ announces one in November runs the old system and the new system at once, in
 the weeks with no slack to reconcile them, and the season decides the
 program's reputation before the program was ready.
 
-Ninety days later you know something true about your own firm, which is more
-than most AI strategies ever deliver.
+Ninety days later you know something true about your own firm, which is what a
+strategy deck cannot give you.
 
 *Soft CTA:* The Workflow Leverage & Trust Assessment is how the test starts →
 https://jimiige.com/workflow-leverage-assessment.html?utm_source=linkedin&utm_medium=campaign_post&utm_campaign=governed-ai-ops_accounting-cpa&utm_content=post-12

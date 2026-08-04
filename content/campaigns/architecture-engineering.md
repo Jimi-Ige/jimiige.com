@@ -91,8 +91,6 @@ week of principal hours. The design judgment, the checking, the client calls,
 that is the product. The assembling, formatting, hunting, and re-solving
 around it is the capacity hiding in the firm you already have.
 
-I wrote a field playbook on exactly this.
-
 *Soft CTA:* Win and Deliver More Projects with Governed AI →
 https://jimiige.com/governed-ai-for-architecture-engineering.html?utm_source=linkedin&utm_medium=campaign_post&utm_campaign=governed-ai-ops_architecture-engineering&utm_content=post-01
 
@@ -103,16 +101,15 @@ spent late, in the construction documents, where the hours actually live.
 That asymmetry runs the economics of every A&E firm I have worked with.
 
 It also points at the growth lever nobody budgets for. Between concept and
-sealed set, a surprising share of hours goes to work the firm has already
-done: the detail redrawn from memory, the spec section rebuilt instead of
-retrieved, the basis-of-design narrative written from scratch for the tenth
-time. None of that is design judgment. All of it competes with design
-judgment for the same fee.
+sealed set, hours disappear into work the firm has already done: the detail
+redrawn from memory, the spec section rebuilt instead of retrieved, the
+basis-of-design narrative written from scratch for the tenth time. None of
+that is design judgment. All of it competes with design judgment for the
+same fee.
 
 Move that assembly work onto governed, reusable rails and the same team
 delivers more of the backlog, without a single additional hire and without
-touching the checking discipline. That is what "grow without proportional
-hiring" actually means in a design firm. It is an operations program, not a
+touching the checking discipline. That is an operations program, not a
 software purchase.
 
 *Soft CTA:* The playbook covers how, chapter by chapter →
@@ -122,7 +119,8 @@ https://jimiige.com/governed-ai-for-architecture-engineering.html?utm_source=lin
 
 "We will staff up to the backlog" quietly prices a bet: that the market will
 supply licensed professionals at a price the fee structure affords, faster
-than the backlog ages. Most firms are losing that bet right now.
+than the backlog ages. It is a bet with no fallback. If the hire does not
+land, the backlog ages anyway.
 
 There is a version of capacity that does not require it. Production hours
 are not all the same hour. Some of them are recoverable: time spent re-solving
@@ -130,9 +128,10 @@ solved problems, assembling SOQs from scattered submittals, building the
 Friday status picture by hand. None of it is the judgment the seal
 certifies. All of it competes with that judgment for the same calendar.
 
-I am not going to tell you what that share is in your firm, because I have
-not measured your firm. That is the point: baseline two workflows for ninety
-days and let your own numbers make the argument, or end it.
+I am not going to tell you how large that recoverable share is in your firm,
+because I have not measured your firm. That is the point: baseline two
+workflows for ninety days and let your own numbers make the argument, or end
+it.
 
 *Soft CTA:* The Workflow Leverage & Trust Assessment is the fixed-scope way in →
 https://jimiige.com/workflow-leverage-assessment.html?utm_source=linkedin&utm_medium=campaign_post&utm_campaign=governed-ai-ops_architecture-engineering&utm_content=post-03
@@ -162,8 +161,8 @@ https://jimiige.com/governed-ai-for-architecture-engineering.html?utm_source=lin
 Watch what actually happens when an RFQ lands. Principals and senior staff
 spend evenings hunting project sheets out of old submittals, updating
 resumes that are six versions stale, and rewriting past-performance
-narratives the firm has written many times before. The firm is assembling
-proof of work it already did, at its most expensive rates.
+narratives the firm has written before. The firm is assembling proof of work
+it already did, at its most expensive rates.
 
 The drafting layer is where the causal evidence actually sits. In a
 preregistered experiment published in Science, access to a general AI
@@ -205,7 +204,7 @@ https://jimiige.com/governed-ai-for-architecture-engineering.html?utm_source=lin
 
 ### Post 07, Theme 3: Improve delivery without lowering quality
 
-The fear in every principals' meeting about AI is the same fear, differently
+The principals' meeting fear about AI is the same fear, differently
 dressed: that throughput will be bought with document quality, and the seal
 will pay for it.
 
@@ -232,9 +231,9 @@ RFI volume is the delayed invoice for document quality. The set that left
 the studio thin comes back six months later as questions, change orders, and
 a contractor who has learned to price your documents accordingly.
 
-Almost no firm closes that loop. The RFIs get answered project by project,
-the lessons stay in the inbox of whoever answered them, and the next set
-carries the same weaknesses out the door.
+Nothing in the standard project workflow closes that loop. The RFIs get
+answered project by project, the lessons stay in the inbox of whoever
+answered them, and the next set carries the same weaknesses out the door.
 
 Two operating changes close it. First, trace last year's RFIs back to their
 documents and put a number on what document quality is costing during
@@ -327,10 +326,10 @@ discipline unchanged, and instrument the numbers. Days 61 to 90: read the
 results against the baseline, codify what worked into defaults and library
 rules, retire what did not, and brief the principals on evidence.
 
-Ninety days later you know something true about your own firm, which is
-more than most AI strategies ever deliver. The seal never moved, the
-checking never thinned, and if the test says stop, you learned that for the
-price of a pilot instead of a program.
+Ninety days later you know something true about your own firm, which is what
+a strategy deck cannot give you. The seal never moved, the checking never
+thinned, and if the test says stop, you learned that for the price of a
+pilot instead of a program.
 
 *Soft CTA:* The Workflow Leverage & Trust Assessment is how the test starts →
 https://jimiige.com/workflow-leverage-assessment.html?utm_source=linkedin&utm_medium=campaign_post&utm_campaign=governed-ai-ops_architecture-engineering&utm_content=post-12

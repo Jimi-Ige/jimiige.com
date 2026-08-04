@@ -79,8 +79,6 @@ Follow one week of partner hours and mark the ones only that partner could
 have spent. The rest is assembly: finding, drafting, formatting,
 reconstructing. That is the capacity hiding in the firm you already have.
 
-I wrote a field playbook on exactly this. Link in the comments.
-
 *Soft CTA:* Grow Delivery Capacity with Governed AI →
 https://jimiige.com/grow-delivery-capacity-with-governed-ai.html?utm_source=linkedin&utm_medium=campaign_post&utm_campaign=governed-ai-ops_management-consulting&utm_content=post-01
 
@@ -189,7 +187,7 @@ https://jimiige.com/grow-delivery-capacity-with-governed-ai.html?utm_source=link
 
 ### Post 07, Theme 3: Improve delivery without lowering quality
 
-The fear in every partner meeting about AI is the same fear, differently
+The partner-meeting fear about AI is the same fear, differently
 dressed: that speed will be bought with quality, and the firm's name will
 pay for it.
 

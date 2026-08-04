@@ -92,21 +92,18 @@ spent. The rest is assembly: hunting for the last solution outline, reformatting
 a response, redrawing a diagram, writing the handover document the budget
 already ran past. That is the capacity hiding inside the firm you already have.
 
-I wrote a field playbook on exactly this. Link in the comments.
-
 *Soft CTA:* Deliver More Projects with Governed AI →
 https://jimiige.com/governed-ai-for-it-consulting.html?utm_source=linkedin&utm_medium=campaign_post&utm_campaign=governed-ai-ops_it-consulting&utm_content=post-01
 
 ### Post 02, Theme 1: Deliver more projects without proportional hiring
 
-Count the senior hours your firm spent on pursuits last quarter. Now count how
-many of them were billable.
-
 Pursuit-to-SOW is where an IT consulting firm's margin is decided, and it runs
-almost entirely on the people delivery cannot spare: the RFP response, the
-solution outline, the estimate, the SOW language, the technical review before
-anything is promised. Most of those hours are not the estimate. They are
-assembly around the estimate.
+almost entirely on the people delivery cannot spare. Count the senior hours your
+firm spent on pursuits last quarter, then count how many of them were billable.
+
+The work is the RFP response, the solution outline, the estimate, the SOW
+language, the technical review before anything is promised. Only one item on
+that list is the estimate. The rest is assembly around it.
 
 The drafting layer is where the causal evidence actually sits. In a preregistered
 experiment with roughly 453 college-educated professionals, access to a general
@@ -125,13 +122,13 @@ https://jimiige.com/governed-ai-for-it-consulting.html?utm_source=linkedin&utm_m
 
 ### Post 03, Theme 1: Deliver more projects without proportional hiring
 
-Bench time is the most expensive number in an IT consulting firm that almost
-nobody forecasts.
+Bench time is the most expensive number in an IT consulting firm, and it is the
+one number the firm only ever reads backward.
 
-Every firm tracks it after the fact. Few see it coming. Roll-off dates live in
-one system, the pipeline lives in another, and the two get reconciled in
-somebody's head about a week before three engineers become overhead. Then a
-fixed bid somewhere quietly pays for them.
+The reason is structural, not managerial. Roll-off dates live in one system, the
+pipeline lives in another, and the two get reconciled in somebody's head about a
+week before three engineers become overhead. Then a fixed bid somewhere quietly
+pays for them.
 
 That is not a hiring problem or a sales problem. It is a signal problem. The
 firm already holds every fact it needs, in project plans, staffing records, and
@@ -151,9 +148,9 @@ Ask a delivery lead where the firm's best data-migration pattern lives. Not the
 final deliverable. The thinking: the sequencing, the cutover plan, the two
 assumptions that turned out to be wrong.
 
-In most firms the honest answer is "in the head of whoever built it," and that
-engineer may be at a competitor now. So the next project rebuilds it, at senior
-rates, on a fixed bid, slightly worse.
+In the firms I have worked in, the honest answer is "in the head of whoever
+built it," and that engineer may be at a competitor now. So the next project
+rebuilds it, at senior rates, on a fixed bid, slightly worse.
 
 An IT consulting firm's edge is what it has already engineered. A firm that
 cannot retrieve its own delivered work is renting its memory from whoever
@@ -183,7 +180,7 @@ head, it is retrieved by asking that head, and the asking scales exactly as
 far as that person's calendar does.
 
 Read that way it is a curation and documentation problem before it is an AI
-problem, and most firms have never done the first part. Curate the patterns,
+problem, and no assistant can do the curation for you. Curate the patterns,
 put an owner and a review date on each one, and you have something worth
 pointing retrieval at. Skip that and assistance only makes an undocumented
 firm arrive at the wrong answer faster.
@@ -215,7 +212,7 @@ https://jimiige.com/governed-ai-for-it-consulting.html?utm_source=linkedin&utm_m
 
 ### Post 07, Theme 3: Raise throughput without diluting engineering quality
 
-The fear in every delivery leadership meeting about AI is the same fear,
+The delivery-leadership fear about AI is the same fear,
 differently dressed: that speed gets bought with quality, and on a fixed bid the
 firm pays for it twice.
 
@@ -249,11 +246,11 @@ https://jimiige.com/governed-ai-for-it-consulting.html?utm_source=linkedin&utm_m
 If you raise delivery throughput without raising review capacity, you have not
 raised capacity. You have raised exposure.
 
-This is the arithmetic most firms skip. Assisted work reaches the design and
-code gates faster, and it arrives fluent, which is the hard part, because fluent
-work reads finished. A gate that approves fluent work unread is not a gate. It
-is a formality with a senior engineer's name on it, and on a fixed bid the firm
-owns every defect it lets through.
+This is the arithmetic the throughput case leaves out. Assisted work reaches the
+design and code gates faster, and it arrives fluent, which is the hard part,
+because fluent work reads finished. A gate that approves fluent work unread is
+not a gate. It is a formality with a senior engineer's name on it, and on a
+fixed bid the firm owns every defect it lets through.
 
 Three things keep the gate real. Name the accountable engineer before the work
 arrives, not after. Budget review time as the scarce resource it is, and protect
@@ -295,13 +292,13 @@ consulting firm it should be rails.
 
 The pattern set fits on one page. Client and project boundaries that decide what
 AI can reach. Access that mirrors project staffing, provisioned and revoked with
-it. Approved tools and approved sources. Credentials out of prompts, absolutely.
-Provenance riding along on everything generated or reused. Review gates before
-anything merges. Named approval points. Retention and reuse rules written at
-project close, while the contract boundaries are still fresh.
+it. Approved tools and approved sources. Credentials out of prompts, without
+exception. Provenance riding along on everything generated or reused. Review
+gates before anything merges. Named approval points. Retention and reuse rules
+written at project close, while the contract boundaries are still fresh.
 
 Every one of those buys speed as well as safety. A reviewer who can see where
-each piece came from reviews in minutes. An engineer with a sanctioned path
+each piece came from is not reconstructing its history first. An engineer with a sanctioned path
 never goes looking for the other one. And this industry carries a reason to get
 it right that other industries do not: a firm that implements AI for clients
 cannot be found running it ungoverned at home. Your own governance posture is a
@@ -352,9 +349,9 @@ both saying. Days 61 to 90: read the results against the baseline, codify what
 worked into defaults and reuse rules, retire what did not, and brief leadership
 on evidence instead of enthusiasm.
 
-Ninety days later you know something true about your own firm, which is more
-than most AI strategies ever deliver. And if the test says stop, you learned
-that for the price of a pilot instead of a program.
+Ninety days later you know something true about your own firm, which is what a
+strategy deck cannot give you. And if the test says stop, you learned that for
+the price of a pilot instead of a program.
 
 *Soft CTA:* The Workflow Leverage & Trust Assessment is how the test starts →
 https://jimiige.com/workflow-leverage-assessment.html?utm_source=linkedin&utm_medium=campaign_post&utm_campaign=governed-ai-ops_it-consulting&utm_content=post-12

@@ -75,7 +75,7 @@ else stays qualitative. Predictions are always labeled as predictions.
 ### Post 01, Theme 1: Grow without proportional hiring
 
 Every agency growth conversation I have sat in eventually becomes a hiring
-conversation, and it is usually the wrong one.
+conversation, and it is the wrong one.
 
 Desks were never the constraint. Senior creative attention is. The people
 whose taste wins pitches and holds the bar take years to grow and cost a
@@ -87,8 +87,6 @@ spent. Direction qualifies. Versioning, deck assembly, status compilation,
 and reference hunting do not. The gap between those two numbers is capacity
 the agency already owns. It is just being spent on the wrong work.
 
-I wrote a field playbook on exactly this. Link below.
-
 *Soft CTA:* Raise Agency Throughput with Governed AI →
 https://jimiige.com/governed-ai-for-creative-agencies.html?utm_source=linkedin&utm_medium=campaign_post&utm_campaign=governed-ai-ops_creative-agencies&utm_content=post-01
 
@@ -97,7 +95,7 @@ https://jimiige.com/governed-ai-for-creative-agencies.html?utm_source=linkedin&u
 Every agency I talk to is using AI. Almost none can show me where it landed
 in the margin.
 
-That gap is not an agency problem; it is everywhere. The 2025 enterprise
+That gap is not an agency problem. It is everywhere. The 2025 enterprise
 surveys report regular AI use at 88 percent of organizations in at least one
 function, while only 39 percent report enterprise-level earnings impact, and
 most experiments never fully scale (McKinsey State of AI 2025; Deloitte
@@ -118,9 +116,9 @@ https://jimiige.com/governed-ai-for-creative-agencies.html?utm_source=linkedin&u
 I went looking for a defensible public benchmark on creative-agency
 utilization and realization. I did not find one I would put my name on.
 
-Plenty of numbers are in circulation. They trace to vendor blogs and
-surveys without published methods, and when I ran them through the evidence
-bar I use for client work, every one failed. So my agency playbook quotes no
+The numbers in circulation trace to vendor blogs and surveys without
+published methods, and when I ran them through the evidence bar I use for
+client work, every one failed. So my agency playbook quotes no
 agency-economics numbers at all, and says so on the first page.
 
 That is not a hedge. It is the point. The only utilization number that
@@ -177,12 +175,12 @@ https://jimiige.com/governed-ai-for-creative-agencies.html?utm_source=linkedin&u
 Reuse has a failure mode that ends agency relationships: one client's
 thinking surfacing in another client's work.
 
-Most rosters hold competitors, or near enough. Point a retrieval tool at
-the whole file server and it does not know that this positioning deck was
-paid for by the brand across the aisle, that this insight came from a
-confidential research debrief, or that these two clients must never share a
-sentence. It will faithfully serve the agency's memory to the wrong room, at
-machine speed.
+An agency with depth in a category holds competitors on its roster, or near
+enough. Point a retrieval tool at the whole file server and it does not know
+that this positioning deck was paid for by the brand across the aisle, that
+this insight came from a confidential research debrief, or that these two
+clients must never share a sentence. It will faithfully serve the agency's
+memory to the wrong room, at machine speed.
 
 So the reuse capability worth building has three properties: curated
 sources rather than the pile, account walls that mirror team assignment, and
@@ -201,7 +199,7 @@ reading precisely, especially in a creative business.
 In a preregistered experiment published in Science, access to a general AI
 assistant cut time on occupation-specific professional writing tasks by
 about 40 percent and raised judged quality by about 18 percent, across
-roughly 453 college-educated professionals (Noy and Zhang, 2023). Note what
+453 college-educated professionals (Noy and Zhang, 2023). Note what
 was measured: controlled writing tasks, evaluator-scored. Production-adjacent
 work. Not creative concepting, not client engagements, and not agency margin.
 
@@ -215,10 +213,10 @@ https://jimiige.com/governed-ai-for-creative-agencies.html?utm_source=linkedin&u
 
 ### Post 08, Theme 3: Improve delivery without lowering quality
 
-The same field experiment that reported gains from AI inside its capability
-frontier reported something agencies should tattoo on the studio wall:
-quality declined when professionals leaned on it for tasks outside that
-frontier (Dell'Acqua et al., 2023). That was consulting tasks at one elite
+A field experiment with consultants reported gains from AI on tasks inside
+its capability frontier. It also reported something agencies should tattoo on
+the studio wall: quality declined when professionals leaned on it for tasks
+outside that frontier (Dell'Acqua et al., 2023). That was consulting tasks at one elite
 firm, so the transfer to creative work is an inference, and the frontier
 itself moves as models change. Which is exactly why the finding matters as a
 design principle rather than a statistic.
@@ -251,8 +249,6 @@ comment is whose, where they collide, and a named decider on the client side
 who resolves it. One feedback channel, one version log both sides can see,
 internal creative review before anything external. The revision count drops
 because the process stops manufacturing revisions.
-
-Averaged feedback is not consensus. It is a new opinion nobody holds.
 
 *Soft CTA:* Approvals and creative review, chapter 7 →
 https://jimiige.com/governed-ai-for-creative-agencies.html?utm_source=linkedin&utm_medium=campaign_post&utm_campaign=governed-ai-ops_creative-agencies&utm_content=post-09
@@ -294,8 +290,8 @@ The fix costs one working session: write the posture down with business
 affairs. What AI may touch and what it may never touch. How human creative
 direction is documented. What the walls between accounts are. What the
 agency says when asked, in plain language, given the same way by everyone.
-Agencies that do this stop dreading the question. Some start bringing it up
-first, because a controlled answer is a trust asset.
+Agencies that do this stop dreading the question. A controlled answer is a
+trust asset, and a trust asset is worth raising before anyone asks for it.
 
 *Soft CTA:* Chapter 8 of the playbook is the blueprint →
 https://jimiige.com/governed-ai-for-creative-agencies.html?utm_source=linkedin&utm_medium=campaign_post&utm_campaign=governed-ai-ops_creative-agencies&utm_content=post-11
@@ -313,9 +309,9 @@ instrument the numbers. Days 61 to 90: read the results against the
 baseline, codify what worked into defaults, retire what did not, and brief
 leadership on evidence.
 
-Ninety days later you know something true about your own shop, which is
-more than most AI strategies ever deliver. And if the test says stop, you
-learned that for the price of a pilot instead of a program.
+Ninety days later you know something true about your own shop, which is what
+a strategy deck cannot give you. And if the test says stop, you learned that
+for the price of a pilot instead of a program.
 
 *Soft CTA:* The Workflow Leverage & Trust Assessment is how the test starts →
 https://jimiige.com/workflow-leverage-assessment.html?utm_source=linkedin&utm_medium=campaign_post&utm_campaign=governed-ai-ops_creative-agencies&utm_content=post-12
