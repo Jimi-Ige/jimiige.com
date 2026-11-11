@@ -37,7 +37,27 @@ the public site.
 Playbooks are hand-authored HTML pages (one per industry, at the repo root)
 sharing `assets/ds/playbook.css` + `assets/ds/playbook.js`. The regulated
 playbook (`governing-ai-in-regulated-workflows.html`) predates this system,
-keeps its own inline styles, and is intentionally untouched.
+keeps its own inline styles, and is intentionally untouched. The real estate
+brokerage playbook (`real-estate-brokerage-sales-operations.html`) is also
+outside this system: it uses the shared playbook assets but keeps its own
+chapter structure, is not in `data/professional-services.json`, and so is not
+covered by `scripts/validate.mjs`. It uses real estate's own terms ("lead",
+"home buyer") on purpose; its claims are ledger rows `RE-001` to `RE-008`.
+Its companion, `brokerage-sales-operations-diagnostic.html`, follows the
+Proposal-to-Project Diagnostic's pattern (no email wall, everything computed
+in the browser) and is likewise outside the validator. Results leave the browser
+only when the reader chooses: an email button (mailto) opens the reader's own email
+with the summary filled in, and a Copy button covers readers without an email app.
+There is deliberately no form service, so no third party and no extra account. Its
+copy is plain language, about grade 5 to 6 on Flesch-Kincaid; keep it there. The
+playbook and diagnostic share the same plain terms: "safeguards" (not controls),
+"closing rate" (not lead-to-close conversion), "trial" (not pilot), "rules-based"
+(not deterministic), "AI-assisted" (not AI-enabled), "baseline" (kept, and defined
+once on each page as the numbers before any change), and the roadmap phases
+Diagnose, Redesign, Build, Check. Neither page states pricing. Section anchors such as
+`#governance-and-controls` keep their old names so links stay valid. The diagnostic's
+recommendation weights (`WEIGHTS` in its script) are a heuristic encoding the
+playbook's guidance, not evidence; keep them out of any published claim.
 
 ## 3. Route inventory
 

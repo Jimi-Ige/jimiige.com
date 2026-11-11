@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Brokerage Sales Operations Diagnostic, Jimi Ige</title>
+<meta name="description" content="A free diagnostic for residential brokerages and real estate teams. Rate 18 statements to see where you are losing business, what to fix first, and what a fix has to earn to pay for itself. Your answers stay in your browser unless you send them.">
+<link rel="canonical" href="https://jimiige.com/brokerage-sales-operations-diagnostic.html">
+<meta property="og:title" content="The Brokerage Sales Operations Diagnostic">
+<meta property="og:description" content="Rate 18 statements about how your brokerage handles leads, follow-up, past clients, transactions, and appointments. See what to fix first and what a fix has to earn to pay for itself. No sign-up.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://jimiige.com/brokerage-sales-operations-diagnostic.html">
+<meta property="og:site_name" content="Jimi Ige">
+<meta property="og:image" content="https://jimiige.com/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The Brokerage Sales Operations Diagnostic">
+<meta name="twitter:description" content="Rate 18 statements about how your brokerage runs. See what to fix first and what a fix has to earn to pay for itself.">
+<meta name="twitter:image" content="https://jimiige.com/assets/og-image.png">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="assets/ds/styles.css">
+<link rel="stylesheet" href="assets/ds/site.css">
+<script src="assets/ds/ds.js" defer></script>
+<style>
+  /* The diagnostic pattern from proposal-to-project-diagnostic.html, plus an
+     operating-model question, a recommended first workflow, and a break-even
+     model. Inputs follow the ROI calculator on resources.html. */
+  .dg-dim { border-top: 1px solid var(--rule-strong); padding-top: var(--space-4); margin-top: var(--space-5); }
+  .dg-dim:first-child { margin-top: var(--space-3); }
+  .dg-dim > .eyebrow { display: block; margin-bottom: var(--space-1); }
+  .dg-dim h3 { font-family: var(--font-serif); font-weight: var(--weight-regular);
+    font-size: var(--size-display-4); line-height: var(--lh-display); letter-spacing: var(--track-display);
+    color: var(--text-display); margin: 0 0 var(--space-3); }
+  .dg-q { border-top: var(--border-hairline); padding: var(--space-3) 0; }
+  .dg-q:first-of-type { border-top: none; }
+  .dg-q .stmt { font-family: var(--font-mono); font-size: var(--size-prose-sm);
+    line-height: var(--lh-prose); color: var(--text-body); display: block; margin-bottom: var(--space-2);
+    max-width: var(--measure-prose); }
+  .dg-scale { display: flex; flex-wrap: wrap; gap: 6px; }
+  .dg-btn { font-family: var(--font-mono); font-size: var(--size-mono-sm); letter-spacing: 1px;
+    cursor: pointer; border: var(--border-default); background: var(--surface-card);
+    color: var(--ink-800); border-radius: var(--radius-none); padding: 0 var(--space-3);
+    height: var(--control-height); }
+  .dg-btn:hover { border-color: var(--copper-600); color: var(--copper-700); }
+  .dg-btn[aria-pressed="true"] { background: var(--ink-900); border-color: var(--ink-900); color: var(--cream-200); }
+
+  .dg-panel { position: sticky; top: 84px; }
+  .dg-score { font-family: var(--font-serif); font-size: var(--size-display-1); line-height: 1;
+    letter-spacing: var(--track-display); color: var(--text-display); }
+  .dg-band { font-family: var(--font-mono); font-size: var(--size-mono-sm); letter-spacing: var(--track-label);
+    text-transform: uppercase; color: var(--copper-700); margin-top: var(--space-1); display: block; }
+  .dg-prog { font-family: var(--font-mono); font-size: var(--size-mono-xs); letter-spacing: var(--track-label);
+    text-transform: uppercase; color: var(--text-muted); margin-top: var(--space-1); display: block; }
+  .dg-bar { margin-top: var(--space-3); }
+  .dg-bar-row { display: flex; align-items: center; gap: var(--space-2); padding: 5px 0; }
+  .dg-bar-lbl { font-family: var(--font-mono); font-size: var(--size-mono-xs); letter-spacing: var(--track-label);
+    text-transform: uppercase; color: var(--text-muted); min-width: 118px; }
+  .dg-bar-track { flex: 1; height: 8px; background: var(--surface-sunken); }
+  .dg-bar-fill { display: block; height: 100%; background: var(--copper-600); width: 0;
+    transition: width var(--dur-base) var(--ease-standard); }
+  .dg-sec { margin-top: var(--space-4); border-top: var(--border-default); padding-top: var(--space-3); }
+  .dg-sec > .eyebrow { display: block; margin-bottom: var(--space-1); }
+  .dg-rec-name { font-family: var(--font-serif); font-size: var(--size-display-4); line-height: var(--lh-display);
+    letter-spacing: var(--track-display); color: var(--text-display); margin: 2px 0 var(--space-1); }
+  .dg-caution { margin-top: var(--space-3); padding: var(--space-2) var(--space-3);
+    border-left: 2px solid var(--copper-600); background: var(--surface-field); }
+  .dg-gap { font-family: var(--font-mono); font-size: var(--size-prose-sm); line-height: var(--lh-prose);
+    color: var(--text-body); padding: var(--space-2) 0 var(--space-2) 22px; position: relative;
+    border-top: var(--border-hairline); }
+  .dg-gap:first-of-type { border-top: none; }
+  .dg-gap:before { content: ""; position: absolute; left: 4px; top: 17px; width: 6px; height: 6px;
+    background: var(--copper-600); }
+  .dg-layout { display: grid; grid-template-columns: 1.35fr 1fr; gap: var(--space-5); align-items: start; }
+  @media (max-width: 900px) { .dg-layout { grid-template-columns: 1fr; } .dg-panel { position: static; } }
+
+  /* break-even model */
+  .be-grid { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-5); align-items: start; margin-top: var(--space-4); }
+  @media (max-width: 900px) { .be-grid { grid-template-columns: 1fr; } }
+  /* grid items must be allowed to shrink, or the results table widens the page */
+  .be-grid > *, .dg-layout > * { min-width: 0; }
+  .be-table .rowhead { min-width: 0; }
+  @media (max-width: 560px) { .be-table table.table th, .be-table table.table td { padding-left: 6px; padding-right: 6px; } }
+  .cin { margin-bottom: var(--space-3); }
+  .cin label { display: block; font-family: var(--font-mono); font-size: var(--size-mono-xs);
+    letter-spacing: var(--track-label); text-transform: uppercase; color: var(--text-muted); margin-bottom: 3px; }
+  .cin .hint { display: block; font-family: var(--font-mono); font-size: var(--size-prose-sm);
+    line-height: var(--lh-prose); color: var(--text-body); margin-bottom: 6px; max-width: var(--measure-prose); }
+  .cin input { width: 100%; background: var(--surface-card); border: var(--border-default);
+    border-radius: var(--radius-none); height: var(--control-height); padding: 0 var(--space-2);
+    font-family: var(--font-mono); font-size: var(--size-mono); letter-spacing: 1px; color: var(--ink-800); }
+  .cin input:hover { border-color: var(--rule-strong); }
+  .crow2 { display: grid; grid-template-columns: 1fr 1fr; gap: 0 var(--space-2); }
+  .be-out { font-family: var(--font-serif); font-size: var(--size-display-2); line-height: 1.05;
+    letter-spacing: var(--track-display); color: var(--text-display); margin: var(--space-1) 0; }
+  .be-math { font-family: var(--font-mono); font-size: var(--size-mono-sm); letter-spacing: 0.5px;
+    color: var(--text-muted); line-height: 1.55; }
+  .be-table { margin-top: var(--space-3); }
+  table.table td.amt, table.table th.amt { text-align: right; }
+  table.table td.amt { white-space: nowrap; }
+  table.table td.amt { color: var(--text-display); }
+</style>
+</head>
+<body>
+
+<div class="doc">
+
+  <nav class="sitenav">
+    <div class="sitenav-inner">
+      <a href="/#top" class="wordmark">
+        <span class="wordmark-name">Jimi Ige LLC</span>
+        <span class="wordmark-practice">Brokerage Sales Operations</span>
+      </a>
+      <div class="nav-links">
+        <a href="/#practice" class="nav-link">Practice</a>
+        <a href="/#evidence" class="nav-link">Track record</a>
+        <a href="/#speaking" class="nav-link">Instruments</a>
+        <a href="/#assessment" class="nav-link">Assessment</a>
+        <a href="resources.html" class="nav-link">Resources</a>
+        <a href="https://calendly.com/jimi-ige/connect" target="_blank" rel="noopener" class="btn btn--primary btn--sm">Book a conversation</a>
+      </div>
+      <button class="nav-toggle" type="button" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+    <div class="nav-menu" id="nav-menu" data-open="false">
+      <a href="/#practice">Practice</a>
+      <a href="/#evidence">Track record</a>
+      <a href="/#speaking">Instruments</a>
+      <a href="/#assessment">Assessment</a>
+      <a href="resources.html">Resources</a>
+      <a href="https://calendly.com/jimi-ige/connect" target="_blank" rel="noopener">Book a conversation</a>
+    </div>
+  </nav>
+
+  <main>
+
+    <div class="rail" aria-hidden="true">
+      <div class="rail-nums"></div>
+      <span class="rail-rule rail-rule--a"></span>
+      <span class="rail-rule rail-rule--b"></span>
+    </div>
+
+    <section class="band band--flush">
+      <div class="band-inner page-head">
+        <span class="eyebrow eyebrow--accent">Free diagnostic &middot; Residential brokerage</span>
+        <h1 class="display-1 ruled" style="max-width:22ch;">Where is your brokerage losing business?</h1>
+        <p class="prose">Answer one question about where your business comes from. Then rate 18 statements about how you handle new leads, follow-up, past clients, transactions, appointments, and safeguards. These are the five areas the <a href="real-estate-brokerage-sales-operations.html">brokerage playbook</a> ranks highest. You get a score, the area to fix first, and your biggest gaps. Then you can check what a fix has to earn to pay for itself.</p>
+        <p class="prose-sm">No sign-up. Your answers stay in your browser unless you choose to email them to me. It takes about five minutes. This is a self-check, not an audit.</p>
+      </div>
+    </section>
+
+    <section class="band band--flush">
+      <div class="band-inner">
+        <div class="dg-layout">
+
+          <div>
+            <section class="dg-dim" style="border-top:none;padding-top:0;">
+              <span class="eyebrow eyebrow--accent">Start here</span>
+              <h3>Where does most of your new business come from?</h3>
+              <div class="dg-scale" role="group" aria-label="Where most of your new business comes from" id="dgModel">
+                <button type="button" class="dg-btn" data-model="leads" aria-pressed="false">Paid or online leads</button>
+                <button type="button" class="dg-btn" data-model="mix" aria-pressed="false">A mix</button>
+                <button type="button" class="dg-btn" data-model="referral" aria-pressed="false">Repeat clients and referrals</button>
+              </div>
+              <p class="prose-sm" style="margin-top:var(--space-2);color:var(--text-muted);">Not sure? The lead source report in your CRM will usually tell you.</p>
+            </section>
+            <p class="mono-sm" style="margin-top:var(--space-5);">Rate each statement: <strong>No</strong> (not true for us), <strong>Partly</strong> (sometimes, or only informally), <strong>Yes</strong> (true, and we can count on it).</p>
+            <form id="dg" aria-label="Brokerage sales operations diagnostic"></form>
+          </div>
+
+          <aside class="card dg-panel">
+            <div class="card-body">
+              <span class="eyebrow eyebrow--accent">Your results</span>
+              <div id="dgScore" class="dg-score">0<span style="font-size:0.4em;color:var(--text-muted);"> / 36</span></div>
+              <span id="dgBand" class="dg-band">Start answering to see your results</span>
+              <span id="dgProg" class="dg-prog">0 of 18 answered</span>
+
+              <div class="dg-bar" id="dgBars"></div>
+
+              <div class="dg-sec">
+                <span class="eyebrow">Fix this first</span>
+                <div id="dgRec"><p class="prose-sm" style="color:var(--text-muted);">Answer the first question and the five workflow sections to see where to start.</p></div>
+              </div>
+
+              <div class="dg-sec">
+                <span class="eyebrow">Your weakest answers</span>
+                <div id="dgGaps"><p class="prose-sm" style="color:var(--text-muted);">They show up here as you go.</p></div>
+              </div>
+
+              <div class="stack-tight" style="margin-top:var(--space-4);">
+                <p class="prose-sm">Want my take on your results? Email them to me. Your email opens with your answers filled in, and nothing is sent until you press send.</p>
+                <a id="dgMail" href="mailto:jimi@jimiige.com?subject=Brokerage%20diagnostic%20summary" class="btn btn--primary btn--sm">Send me your summary</a>
+                <a href="https://calendly.com/jimi-ige/connect?utm_source=site&amp;utm_medium=diagnostic&amp;utm_campaign=brokerage-sales-ops&amp;utm_content=panel" target="_blank" rel="noopener" class="btn btn--secondary btn--sm">Book a conversation</a>
+                <button id="dgCopy" class="btn btn--ghost btn--sm" type="button">Copy the summary</button>
+                <span id="dgCopied" class="mono-sm" style="display:none;color:var(--risk-low-text);">Copied</span>
+                <p class="mono-sm">Email did not open? Copy the summary and paste it into an email to <a href="mailto:jimi@jimiige.com">jimi@jimiige.com</a>.</p>
+              </div>
+            </div>
+          </aside>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="break-even">
+      <div class="band-inner">
+        <div class="band-head"><span class="eyebrow">Break-even on your numbers</span></div>
+        <h2 class="display-2 ruled" style="max-width:24ch;">What does a fix have to earn to pay for itself?</h2>
+        <p class="prose">This is the model from Chapter 5 of the playbook. Your closing rate is the share of your leads that become closings. Before you ask what a change might earn, ask how much it must raise that rate to cover its cost. The starting numbers are examples, not industry figures. Replace each one with your own.</p>
+        <div class="be-grid">
+          <div>
+            <div class="cin"><label for="beLeads">New leads per month</label><span class="hint">Count inquiries from every source, including referrals. Use a recent monthly average.</span><input id="beLeads" type="number" min="0" step="1" value="200"></div>
+            <div class="cin"><label for="beContrib">Brokerage income per extra closing (USD)</label><span class="hint">What the brokerage keeps from one more closing, after agent splits and per-deal costs.</span><input id="beContrib" type="number" min="0" step="100" value="3000"></div>
+            <div class="cin"><label for="beMonthly">Monthly cost of the change (USD)</label><span class="hint">Software, services, and support for this one workflow, not your whole tech budget.</span><input id="beMonthly" type="number" min="0" step="50" value="1500"></div>
+            <div class="crow2">
+              <div class="cin"><label for="beSetup">One-time setup cost (USD)</label><input id="beSetup" type="number" min="0" step="500" value="6000"></div>
+              <div class="cin"><label for="beMonths">Months to spread it over</label><input id="beMonths" type="number" min="1" step="1" value="12"></div>
+            </div>
+          </div>
+          <div class="card"><div class="card-body">
+            <span class="eyebrow eyebrow--accent">Needed to break even</span>
+            <div id="beOut" class="be-out">0.33 points</div>
+            <div id="beMath" class="be-math"></div>
+            <div class="table-wrap be-table"><table class="table"><thead><tr><th class="stmt">If your closing rate rises by</th><th class="amt">Extra closings per month</th><th class="amt">Net gain per month</th></tr></thead><tbody id="beRows"></tbody></table></div>
+            <p class="prose-sm" style="margin-top:var(--space-3);"><strong>These numbers are hypothetical. They are not promised results or industry benchmarks.</strong> No row is a prediction. Real closings come in whole numbers and take months to arrive. The model also assumes your lead quality, agent capacity, and mix of deals stay the same. And it assumes you can tell which closings the change produced.</p>
+          </div></div>
+        </div>
+        <p class="prose-sm" style="margin-top:var(--space-4);">The more leads you have, the more a small improvement is worth. No reliable study shows how many closings these changes add for a brokerage. So use this to set the bar a trial has to clear. Then measure the trial against your baseline: your own numbers before any change.</p>
+      </div>
+    </section>
+
+    <section class="band">
+      <div class="band-inner">
+        <div class="band-head"><span class="eyebrow">Reading your results</span></div>
+        <h2 class="display-2 ruled" style="max-width:24ch;">What the score does and does not mean.</h2>
+        <p class="prose">The score shows which workflow is weakest. It does not grade your brokerage against others. The research behind the playbook found no reliable published benchmark to compare against. The "fix this first" pick is a rule of thumb. It is your weakest workflow, weighted toward the ones your business depends on most.</p>
+        <div class="grid-2" style="margin-top:var(--space-4);">
+          <div class="stack-tight"><span class="eyebrow eyebrow--accent">Safeguards score lowest</span><p class="prose-sm">Fix these first, whatever else is weak. Automation repeats what you already do on a bigger scale, gaps included. That goes for consent records, fair housing checks, and human review.</p></div>
+          <div class="stack-tight"><span class="eyebrow eyebrow--accent">Your main workflow scores lowest</span><p class="prose-sm">The workflow your business depends on most is running on habit. The "fix this first" pick weighs this most heavily. It is usually the clearest place to start.</p></div>
+          <div class="stack-tight"><span class="eyebrow eyebrow--accent">No to the reporting statements</span><p class="prose-sm">The last statement in the new leads, past clients, and appointments sections asks if you can pull the numbers. If you cannot, your first job is to set a baseline. Without one, you cannot check any business case, including the one above.</p></div>
+          <div class="stack-tight"><span class="eyebrow eyebrow--accent">People give different answers</span><p class="prose-sm">Have the broker-owner, a team leader, and the transaction coordinator each take it on their own. Where their answers differ is usually where to look hardest.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band">
+      <div class="band-inner">
+        <div class="band-head"><span class="eyebrow">The 45-day path</span></div>
+        <h2 class="display-2 ruled">From diagnostic to a first trial.</h2>
+        <div class="register register--single" style="margin-top:var(--space-4);">
+          <div class="register-row"><span class="register-n">1.</span><span class="prose-sm"><strong>Days 1 to 10. Diagnose.</strong> Map how a lead becomes a closing. Review your CRM setup, lead sources, access rights, and handoffs. Set your baseline.</span></div>
+          <div class="register-row"><span class="register-n">2.</span><span class="prose-sm"><strong>Days 11 to 20. Redesign.</strong> Decide how the workflow should run: the rules, who owns each step, what happens when something goes wrong, and where a person signs off. Then pick the simplest setup that does all of that.</span></div>
+          <div class="register-row"><span class="register-n">3.</span><span class="prose-sm"><strong>Days 21 to 35. Build.</strong> Connect the tools and set up the automation. Test what happens with duplicates, opt-outs, and problems that need a manager. Train the people who will use it.</span></div>
+          <div class="register-row"><span class="register-n">4.</span><span class="prose-sm"><strong>Days 36 to 45. Check.</strong> Compare the results with your baseline, and decide on the evidence whether to expand. Keep watching closings, which take longer than 45 days to show up.</span></div>
+        </div>
+        <div class="row" style="margin-top:var(--space-5);">
+          <a href="real-estate-brokerage-sales-operations.html" class="btn btn--secondary">The brokerage playbook</a>
+          <a href="https://calendly.com/jimi-ige/connect?utm_source=site&amp;utm_medium=diagnostic&amp;utm_campaign=brokerage-sales-ops&amp;utm_content=path" target="_blank" rel="noopener" class="btn btn--primary">Book a conversation</a>
+        </div>
+        <p class="mono-sm" style="margin-top:var(--space-3);">Nothing here is legal advice.</p>
+      </div>
+    </section>
+
+  </main>
+</div>
+
+<footer class="sitefoot">
+  <div class="sitefoot-inner">
+    <span class="row" style="gap:var(--space-4);">
+      <span class="foot-name">Jimi Ige</span>
+      <a href="https://www.linkedin.com/in/jimi-ige/" target="_blank" rel="noopener" class="foot-link">LinkedIn</a>
+    </span>
+    <span class="foot-meta">AI Governance, Deployment &amp; Adoption &middot; Washington, D.C. &middot; &copy; 2026 Jimi Ige LLC</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var PB = 'real-estate-brokerage-sales-operations.html';
+  // Workflow sections in the playbook's ranking order, then the safeguards (controls).
+  var DIMS = [
+    { key:'lead', name:'New leads', title:'Responding to new leads', eyebrow:'Workflow 01', anchor:'#speed-to-lead',
+      blurb:'Does every new inquiry reach the right agent fast, with a record of it?',
+      first:'Get every lead source into the CRM. Assign leads by written rules, and alert someone when a lead sits unassigned. Track response time by source. Start with simple rule-based automation, not AI.',
+      qs:[
+        'Every new inquiry, from every lead source, goes into the CRM automatically.',
+        'Written rules decide which agent gets each lead. If a lead is not assigned, someone is alerted.',
+        'We can pull our typical response time for each lead source from real data, not guesses.'
+      ]},
+    { key:'nurture', name:'Follow-up', title:'Following up with existing contacts', eyebrow:'Workflow 02', anchor:'#nurturing-and-reactivation',
+      blurb:'Do the people already in your CRM get followed up?',
+      first:'Give every active contact an owner and a next follow-up date. Review quiet contacts on a schedule. When one responds, send them back to their agent. AI-written drafts are optional.',
+      qs:[
+        'Every active contact in the CRM has an owner and a next follow-up date.',
+        'Contacts who have gone quiet are reviewed on a schedule, not only when an agent remembers.',
+        'When a quiet contact replies or shows interest, they go back to their agent with the full history.'
+      ]},
+    { key:'past', name:'Past clients', title:'Past clients and referrals', eyebrow:'Workflow 03', anchor:'#past-client-retention',
+      blurb:'Do past clients stay in touch and send you repeat business and referrals?',
+      first:'Name someone to stay in touch with every past client. Schedule check-ins after closing and on key dates. Record who referred each new client. Personal outreach stays with the agent.',
+      qs:[
+        'After closing, every client has a named person responsible for staying in touch.',
+        'Check-ins after closing, and on dates like home purchase anniversaries, are scheduled, not left to memory.',
+        'We record who referred each new client, and we can see how many referrals turn into closings.'
+      ]},
+    { key:'txn', name:'Transactions', title:'Transactions and deadlines', eyebrow:'Workflow 04', anchor:'#transaction-coordination',
+      blurb:'Do closings run on a system, or on someone\'s memory?',
+      first:'Run every transaction from one standard checklist. Set deadlines from checked dates, with reminders and an alert to a manager. Flag missing items and give each one an owner.',
+      qs:[
+        'Every transaction runs from a standard checklist in one system.',
+        'Contract deadlines are set from checked dates, with reminders, and a manager is alerted when one is at risk.',
+        'Missing documents and missed steps are flagged, and someone owns fixing each one.'
+      ]},
+    { key:'appt', name:'Appointments', title:'Turning appointments into clients', eyebrow:'Workflow 05', anchor:'#appointment-to-client',
+      blurb:'Do buyer and listing appointments turn into signed clients?',
+      first:'Use one prep sheet for every appointment. Log every result with a follow-up task. Track how many appointments become clients, by agent and lead source. AI-drafted prep sheets are optional, and an agent reviews them.',
+      qs:[
+        'Agents prepare for every appointment using a standard prep sheet.',
+        'The result of every appointment is logged in the CRM, with a follow-up task.',
+        'We can see how many appointments turn into signed clients, by agent and by lead source.'
+      ]},
+    { key:'ctrl', name:'Safeguards', title:'Safeguards', eyebrow:'Safeguards', anchor:'#governance-and-controls',
+      blurb:'What keeps automation safe when it touches client contacts and contracts?',
+      qs:[
+        'Automated calls, texts, and marketing emails go only to people whose consent we have on record. Opting out stops them right away.',
+        'We check lead routing, ad targeting, and any automated suggestions for fair housing risk.',
+        'A person checks anything AI writes or pulls out, like messages or contract dates, before it is sent or used.'
+      ]}
+  ];
+  // How much each workflow matters to each operating model. A heuristic that
+  // encodes the playbook's own guidance: lead buyers start with speed-to-lead,
+  // referral-driven teams with past clients. Not a benchmark.
+  var WEIGHTS = {
+    leads:    { lead:1.0,  nurture:0.9,  past:0.5,  txn:0.6, appt:0.8  },
+    mix:      { lead:0.85, nurture:0.85, past:0.85, txn:0.7, appt:0.75 },
+    referral: { lead:0.55, nurture:0.85, past:1.0,  txn:0.7, appt:0.75 }
+  };
+  var MODEL_LABEL = { leads:'Paid or online leads', mix:'A mix', referral:'Repeat clients and referrals' };
+  var LABELS = ['No','Partly','Yes'];
+  var answers = {}, model = null;
+
+  function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+
+  var form = document.getElementById('dg');
+  var html = '';
+  DIMS.forEach(function(d){
+    html += '<section class="dg-dim"><span class="eyebrow eyebrow--accent">'+d.eyebrow+'</span>'+
+            '<h3>'+esc(d.title)+'</h3><p class="prose-sm" style="margin:0 0 var(--space-3);color:var(--text-muted);">'+esc(d.blurb)+'</p>';
+    d.qs.forEach(function(q, qi){
+      var id = d.key+'-'+qi;
+      html += '<div class="dg-q"><span class="stmt">'+esc(q)+'</span><div class="dg-scale" role="group" aria-label="'+esc(q)+'">';
+      for (var v=0; v<3; v++){
+        html += '<button type="button" class="dg-btn" data-q="'+id+'" data-v="'+v+'" aria-pressed="false">'+LABELS[v]+'</button>';
+      }
+      html += '</div></div>';
+    });
+    html += '</section>';
+  });
+  form.innerHTML = html;
+
+  document.getElementById('dgBars').innerHTML = DIMS.map(function(d){
+    return '<div class="dg-bar-row"><span class="dg-bar-lbl">'+esc(d.name)+'</span>'+
+           '<span class="dg-bar-track"><i class="dg-bar-fill" id="bar-'+d.key+'"></i></span></div>';
+  }).join('');
+
+  var totalQs = DIMS.reduce(function(a,d){return a + d.qs.length;},0);
+  var maxTotal = totalQs*2;
+
+  function band(pct){
+    // a high total must not read as healthy while the controls are failing
+    if (pct >= 0.55 && controlsWeak()) return 'Strong workflows, weak safeguards.';
+    if (pct >= 0.8) return 'Strong. Measure it and build on it.';
+    if (pct >= 0.55) return 'Working, with some clear gaps.';
+    if (pct >= 0.3) return 'Mostly informal, so things slip through.';
+    return 'Mostly running on habit.';
+  }
+
+  function dimStats(d){
+    var got = 0, answered = 0;
+    d.qs.forEach(function(q, qi){ var v = answers[d.key+'-'+qi]; if (v !== undefined){ got += v; answered++; } });
+    return { got:got, max:d.qs.length*2, answered:answered, complete: answered === d.qs.length };
+  }
+
+  function recommend(){
+    if (!model) return null;
+    var best = null;
+    for (var i=0; i<DIMS.length; i++){
+      var d = DIMS[i];
+      if (d.key === 'ctrl') continue;
+      var s = dimStats(d);
+      if (!s.complete) return null;
+      var p = WEIGHTS[model][d.key] * (1 - s.got/s.max);
+      if (best === null || p > best.p) best = { d:d, p:p, s:s, n:i+1 };
+    }
+    return best;
+  }
+
+  function controlsWeak(){
+    var c = dimStats(DIMS[DIMS.length-1]);
+    return c.complete && c.got/c.max < 0.5;
+  }
+
+  function update(){
+    var total = 0, gaps = [];
+    DIMS.forEach(function(d){
+      var s = dimStats(d);
+      total += s.got;
+      d.qs.forEach(function(q, qi){ var v = answers[d.key+'-'+qi]; if (v === 0 || v === 1) gaps.push({d:d.name, q:q, v:v}); });
+      var fill = document.getElementById('bar-'+d.key);
+      if (fill) fill.style.width = (s.answered ? (s.got/s.max)*100 : 0) + '%';
+    });
+    var answeredAll = Object.keys(answers).length;
+    document.getElementById('dgScore').innerHTML = total + '<span style="font-size:0.4em;color:var(--text-muted);"> / '+maxTotal+'</span>';
+    document.getElementById('dgBand').textContent = answeredAll ? band(total/maxTotal) : 'Start answering to see your results';
+    document.getElementById('dgProg').textContent = answeredAll + ' of ' + totalQs + ' answered' + (model ? ' · ' + MODEL_LABEL[model] : '');
+
+    var r = recommend(), rec = document.getElementById('dgRec');
+    if (!r) {
+      rec.innerHTML = '<p class="prose-sm" style="color:var(--text-muted);">Answer the first question and the five workflow sections to see where to start.</p>';
+    } else if (r.p === 0) {
+      rec.innerHTML = '<p class="prose-sm">You answered Yes to every workflow statement, so nothing stands out. Check your answers against your CRM data with a colleague before you rely on them.</p>';
+    } else {
+      rec.innerHTML = '<div class="dg-rec-name">'+esc(r.d.title)+'</div>'+
+        '<p class="prose-sm">'+esc(r.d.first)+'</p>'+
+        '<p class="mono-sm" style="margin-top:var(--space-1);">Your weakest area, given where your business comes from. <a href="'+PB+r.d.anchor+'">Workflow '+r.n+' in the playbook</a></p>';
+    }
+    if (controlsWeak()) {
+      rec.innerHTML += '<div class="dg-caution"><p class="prose-sm"><strong>Before you automate any outreach:</strong> your safeguards score is low. First make sure you have consent on record, a fair housing check, and a person reviewing AI work. This comes first, whatever you fix. <a href="'+PB+'#governance-and-controls">Chapter 4</a></p></div>';
+    }
+
+    gaps.sort(function(a,b){return a.v - b.v;});
+    var g = gaps.slice(0,5);
+    document.getElementById('dgGaps').innerHTML = g.length
+      ? g.map(function(x){return '<div class="dg-gap"><strong>'+esc(x.d)+'.</strong> '+esc(x.q)+'</div>';}).join('')
+      : (answeredAll ? '<p class="prose-sm" style="color:var(--text-muted);">No weak answers yet. Try it again with a colleague and compare.</p>'
+                     : '<p class="prose-sm" style="color:var(--text-muted);">They show up here as you go.</p>');
+    refreshMail();
+  }
+
+  document.getElementById('dgModel').addEventListener('click', function(e){
+    var b = e.target.closest('.dg-btn');
+    if (!b) return;
+    model = b.getAttribute('data-model');
+    [].forEach.call(this.querySelectorAll('.dg-btn'), function(x){ x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+    update();
+  });
+
+  form.addEventListener('click', function(e){
+    var b = e.target.closest('.dg-btn');
+    if (!b) return;
+    var q = b.getAttribute('data-q');
+    answers[q] = parseInt(b.getAttribute('data-v'), 10);
+    [].forEach.call(form.querySelectorAll('.dg-btn[data-q="'+q+'"]'), function(x){
+      x.setAttribute('aria-pressed', x === b ? 'true' : 'false');
+    });
+    update();
+  });
+
+  // Break-even model -------------------------------------------------------
+  var MINUS = '−';
+  function num(id, min){ var v = parseFloat(document.getElementById(id).value); return isFinite(v) ? Math.max(min, v) : min; }
+  function usd(n){ var a = Math.round(Math.abs(n)); return (n < -0.5 ? MINUS : '') + '$' + a.toLocaleString('en-US'); }
+  function trim(n, dp){ return String(Math.round(n * Math.pow(10, dp)) / Math.pow(10, dp)); }
+  var LIFTS = [0.25, 0.5, 1, 2];
+  var be = null;
+
+  function calc(){
+    var L = num('beLeads', 0), M = num('beContrib', 0), R = num('beMonthly', 0), S = num('beSetup', 0), N = num('beMonths', 1);
+    var C = R + S / N;
+    var out = document.getElementById('beOut'), math = document.getElementById('beMath'), rows = document.getElementById('beRows');
+    if (L <= 0 || M <= 0) {
+      be = null;
+      out.textContent = 'Cannot calculate';
+      math.textContent = 'Enter new leads and income per closing, both above zero.';
+      rows.innerHTML = '';
+      refreshMail();
+      return;
+    }
+    var pp = C / (L * M) * 100;
+    be = { L:L, M:M, C:C, pp:pp };
+    out.textContent = pp > 100 ? 'Over 100 points' : trim(pp, 2) + ' points';
+    math.textContent = usd(C) + ' a month (' + usd(R) + ' monthly + ' + usd(S) + ' setup over ' + trim(N, 1) + ' months) ' +
+      '÷ (' + trim(L, 0) + ' leads × ' + usd(M) + ') = ' + trim(pp, 2) + ' percentage points on your closing rate. ' +
+      'That is about ' + trim(C / M, 2) + ' more closings a month.';
+    rows.innerHTML = LIFTS.map(function(x){
+      var closings = L * x / 100, net = closings * M - C;
+      return '<tr><td><span class="rowhead">' + x + (x === 1 ? ' point' : ' points') + '</span></td><td class="amt">' + trim(closings, 2) + '</td><td class="amt">' + usd(net) + '</td></tr>';
+    }).join('');
+    refreshMail();
+  }
+  ['beLeads','beContrib','beMonthly','beSetup','beMonths'].forEach(function(id){
+    document.getElementById(id).addEventListener('input', calc);
+  });
+
+  // Summary ------------------------------------------------------------------
+  function summaryText(){
+    var lines = ['Brokerage Sales Operations Diagnostic', ''];
+    lines.push('Most new business from: ' + (model ? MODEL_LABEL[model] : 'not answered'));
+    var total = 0;
+    DIMS.forEach(function(d){ var s = dimStats(d); total += s.got; lines.push(d.title + ': ' + s.got + ' / ' + s.max + (s.complete ? '' : ' (incomplete)')); });
+    lines.push('', 'Total: ' + total + ' / ' + maxTotal + (Object.keys(answers).length ? ', ' + band(total/maxTotal) : ''));
+    var r = recommend();
+    if (r && r.p > 0) lines.push('Fix this first: ' + r.d.title);
+    if (controlsWeak()) lines.push('Caution: the safeguards score is low. Put consent records, fair housing checks, and human review in place before automating outreach.');
+    if (be) lines.push('', 'Break-even: closing rate up ' + trim(be.pp, 2) + ' percentage points (' + trim(be.L, 0) + ' leads a month, ' + usd(be.M) + ' per closing, ' + usd(be.C) + ' a month in cost). Hypothetical.');
+    lines.push('', 'A self-check, not a benchmark or an audit. From jimiige.com.');
+    return lines.join('\n');
+  }
+  function refreshMail(){
+    var body = 'Hi Jimi,\n\nHere are my results from the brokerage diagnostic.\n\n' + summaryText();
+    document.getElementById('dgMail').href = 'mailto:jimi@jimiige.com?subject=' +
+      encodeURIComponent('Brokerage diagnostic summary') + '&body=' + encodeURIComponent(body);
+  }
+  document.getElementById('dgCopy').addEventListener('click', function(){
+    var txt = summaryText();
+    var c = document.getElementById('dgCopied');
+    function done(){ c.style.display='inline'; setTimeout(function(){ c.style.display='none'; }, 2200); }
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(done, done); else done();
+  });
+
+  calc();
+  update();
+})();
+</script>
+</body></html>
