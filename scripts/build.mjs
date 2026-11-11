@@ -48,6 +48,7 @@ const PUBLIC_PAGES = [
   { loc: '/audit-readiness.html', lastmod: '2026-06-28', changefreq: 'monthly', priority: '0.8' },
   { loc: '/maturity-assessment.html', lastmod: '2026-06-28', changefreq: 'monthly', priority: '0.8' },
   { loc: '/readiness-audit.html', lastmod: '2026-06-28', changefreq: 'monthly', priority: '0.8' },
+  { loc: '/value-assessment.html', lastmod: '2026-11-11', changefreq: 'monthly', priority: '0.8' },
   { loc: '/governed-ai-for-it-consulting.html', lastmod: '2026-07-30', changefreq: 'monthly', priority: '0.7' },
   { loc: '/governed-ai-for-accounting-cpa-firms.html', lastmod: '2026-07-30', changefreq: 'monthly', priority: '0.7' },
   { loc: '/governed-ai-for-law-firms.html', lastmod: '2026-07-30', changefreq: 'monthly', priority: '0.7' },
