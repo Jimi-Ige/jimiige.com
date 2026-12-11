@@ -32,7 +32,9 @@
   .gm-meta dt { font-family: var(--font-mono); font-size: var(--size-mono-xs); letter-spacing: var(--track-label); text-transform: uppercase; }
   .gm-meta dd { margin: 0; }
   .gm-hash { font-family: var(--font-mono); font-size: 12px; word-break: break-all; }
-  .gm-notice { border-top: 1px solid currentColor; padding-top: var(--space-3); margin-top: var(--space-4); }
+  .gm-record { border-top: 1px solid var(--ink-300); }
+  .gm-record p { margin: 0 0 var(--space-2); color: var(--ink-500); font-size: 12px; }
+  .gm-record .gm-hash { font-size: 11px; }
 </style>
 </head>
 <body>
@@ -148,19 +150,45 @@
 
     <section class="band band--flush">
       <div class="band-inner">
-        <div class="band-head"><span class="eyebrow">Dated record</span></div>
-        <h2 class="display-2 ruled" style="max-width:24ch;">What was published, and when.</h2>
-        <p class="prose">Version 1.0 of this method is set out in two sample change plans (Microsoft 365 Copilot adoption, and AI workflow transformation) and the tracker. The documents are not published here. Their SHA-256 fingerprints are, so the exact files held on the publication date can be matched later without disclosing them.</p>
-        <div class="table-wrap"><table class="table"><thead><tr><th>Document (version 1.0)</th><th>SHA-256</th></tr></thead><tbody>
-          <tr><td>Copilot adoption change plan (PDF)</td><td><span class="gm-hash">b24d374dfc77e7997f9192f664182c800752952e03c335d16e5f4b118ba0799e</span></td></tr>
-          <tr><td>AI workflow transformation change plan (PDF)</td><td><span class="gm-hash">da7184e49a80d55aa9a7720bff0bf264f4680e3c5322898366f93ff7d4d46a12</span></td></tr>
-          <tr><td>Change and adoption tracker (XLSX)</td><td><span class="gm-hash">2eb7ab12870c41e533d7c3befcf5a01257e05bf38177d3fec773685f14b1fedb</span></td></tr>
-        </tbody></table></div>
-        <div class="gm-notice prose-sm">
-          <p>&copy; 2026 Jimi Ige LLC. All rights reserved. &quot;Governed adoption on a Prosci backbone,&quot; this page and the documents fingerprinted above are original works of Jimi Ige, first published 11 December 2026. Reproduction or adaptation of this text or those documents requires written permission.</p>
-          <p>Prosci, ADKAR and the Prosci 3-Phase Process are trademarks of Prosci, Inc. Microsoft 365 Copilot is a trademark of Microsoft Corporation. Gartner and NIST are cited for the framing noted above. No affiliation or endorsement is implied.</p>
-          <p>The full sample plans are shared on request: <a href="mailto:resume@jimiige.com">resume@jimiige.com</a>.</p>
+        <div class="band-head"><span class="eyebrow">Resources</span></div>
+        <h2 class="display-2 ruled" style="max-width:24ch;">The method, written out in full.</h2>
+        <p class="prose">Two sample change plans and the tracker that runs them. Client names, figures and internal method names are removed; [Client] marks where an engagement&#39;s specifics go.</p>
+        <div class="stack" style="margin-top:var(--space-4);">
+          <a href="downloads/governed-adoption/Jimi-Ige-Copilot-Adoption-Change-Plan.pdf" class="card" download>
+            <div class="card-head">
+              <div class="card-headings">
+                <span class="eyebrow">Change plan &middot; PDF &middot; 10 pages</span>
+                <h3 class="card-title">Microsoft 365 Copilot adoption &darr;</h3>
+              </div>
+            </div>
+            <div class="card-body"><p class="prose-sm">Taking Copilot from license deployment to measured, governed daily use: impact by persona, sponsor and manager plans, communications, training, resistance, readiness gates and the closed-loop scorecard.</p></div>
+          </a>
+          <a href="downloads/governed-adoption/Jimi-Ige-AI-Workflow-Transformation-Change-Plan.pdf" class="card" download>
+            <div class="card-head">
+              <div class="card-headings">
+                <span class="eyebrow">Change plan &middot; PDF &middot; 11 pages</span>
+                <h3 class="card-title">AI workflow transformation &darr;</h3>
+              </div>
+            </div>
+            <div class="card-body"><p class="prose-sm">Redesigning an operational workflow around AI with human review built in, including autonomy levels, decision rights and governing shared work between people and agents.</p></div>
+          </a>
+          <a href="downloads/governed-adoption/Jimi-Ige-Change-Adoption-Tracker.xlsx" class="card" download>
+            <div class="card-head">
+              <div class="card-headings">
+                <span class="eyebrow">Tracker &middot; Excel workbook</span>
+                <h3 class="card-title">Change and adoption tracker &darr;</h3>
+              </div>
+            </div>
+            <div class="card-body"><p class="prose-sm">Change impacts, ADKAR pulse by persona, adoption scorecard, wave readiness gates, resistance and governance signals, leadership alignment and a sponsor dashboard.</p></div>
+          </a>
         </div>
+      </div>
+    </section>
+
+    <section class="band band--tight gm-record">
+      <div class="band-inner prose-sm">
+        <p><strong>Record.</strong> Method version 1.0, first published <time datetime="2026-12-11">11 December 2026</time> by Jimi Ige. &copy; 2026 Jimi Ige LLC. All rights reserved; reproduction or adaptation of this page or the documents above requires written permission. SHA-256 of the v1.0 documents: Copilot plan <span class="gm-hash">b24d374dfc77e7997f9192f664182c800752952e03c335d16e5f4b118ba0799e</span>; workflow plan <span class="gm-hash">da7184e49a80d55aa9a7720bff0bf264f4680e3c5322898366f93ff7d4d46a12</span>; tracker <span class="gm-hash">2eb7ab12870c41e533d7c3befcf5a01257e05bf38177d3fec773685f14b1fedb</span>.</p>
+        <p>Prosci, ADKAR and the Prosci 3-Phase Process are trademarks of Prosci, Inc. Microsoft 365 Copilot is a trademark of Microsoft Corporation. This method is independent work; no affiliation or endorsement is implied.</p>
       </div>
     </section>
 
